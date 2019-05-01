@@ -18,3 +18,27 @@ Once compiled, questions to address:
 
 ## Workflow for competition data cleaning:
 
+* Considerations: Pct_green generally only for AVFA, sometimes VUMY. Noted by CTW to monitor phenology informally. Stalks generally only counted for AVFA (also counted informally by CTW, stalks = main stem + tillers), sometimes exists for LACA (stalks = count mainstem + branches). 2nd samples taken generally in May just for forbs to compare April weights vs May weights. # flowers recorded for all LACA phyto stems by LMH in April (a few TRHI and ESCA if had flowers, but not many did), #flowers/buds for ANPP plants noted by CTW informally while weighing (mostly LACA only, and May ESCA where available).*
+
+### (1) Clean and prep ANPP (phytometers and background competitors):
+*Notes: Pct green recorded for VUMY and AVFA (CTW clipped, recorded for informal phenology data); LACA flowers/buds--also broken stems (how to treat this?); AVFA stalks (tillers/culms). 
+
+There are a good number of late-season samples for ESCA, TRHI, and LACA background competitors. Maybe worth creating a script to sensitivity check those?*
+
+
+### (2) Clean and prep stems counts (phytometers and background competitors):
+* Notes: Pct green recorded for VUMY and AVFA (CTW clipped, recorded for informal phenology data); LACA flowers -- for phytometers, dataset denotes whether flowers counted in whole plot or subsample (even if stems only counted in subsample)*
+
+
+#### Stem count notes:
+* Pct_green and Stalks columns only apply to AVFA (stalks = tillers)
+* Flower count only for LACA *or* May ESCA samples (because some plants actually had flowers then, April was too early for ESCA flowering). LACA flowers not counted in field, only in lab during weighing
+
+### (3) Derive allometric relationships:
+
+### (4) Combine all:
+
+
+## Questions/ideas from data cleaning:
+* Number of LACA flowers and buds present noted during weighing (not intentionally measured, CTW noted more from curiosity re: phenology).. if we use flowers for anything, should # flowers and # buds be summed?
+* Since flower info is available for LACA phytometers and background, could compare biomass projected fecundity (via allometric relationship) to count flowers/buds projected fecundity (via avg seed count per head? consider range of seeds per LACA head in specimen dataset)
