@@ -9,7 +9,7 @@
 * Maybe: Post-germination competition stem counts from Dec 2016 (but stem counts overestimated [i.e. quality issues that can't be resolved with that dataset])
 
 ## Overview:
-We counted all stems (number of individual plants) for phytometers and background stems for the entire competition plot (when sparse) or in a subsample (when dense). Biomass samples were clipped for phytometers and background. At least 20 specimens per competion experiment species were clipped, selecting a size gradient from small to large, in fall dry and wet plots, and seed count and dry mass recorded (seeds not developed on ESCA and TRHI to count, so no seed data for those species). Using the specimen dataset, project the relationship between individual biomass and fecundity per species in wet and dry. Using that relationship, estimate fecundity and biomass for background competitors at the competition plot level and fecundity (and biomass?) for phytometers (*? we know how many individuals were at phytometer positions*).  
+We counted all stems (number of individual plants) for phytometers and background stems for the entire competition plot (when sparse) or in a subsample (when dense). Biomass samples were clipped for phytometers and background. At least 20 specimens per competion experiment species were clipped, selecting a size gradient from small to large, in fall dry and wet plots, and seed count and dry mass recorded (seeds not developed on ESCA and TRHI to count, so no seed data for those species). Using the specimen dataset, project the relationship between individual biomass and fecundity per species in wet and dry. Using that relationship, estimate fecundity and biomass for background competitors at the competition plot level and fecundity and biomass for phytometers (*sometimes phyto ANPP may be amount clipped, sometimes more than if didn't clip all [we know how many individuals grew at phytometer positions]*).  
 
 Once compiled, questions to address:
 * What is the pairwise competitive relationship between species? Both in ANPP and fecundity.
@@ -52,3 +52,8 @@ _Goal is data table that contains plot, treatment info, background competitor, d
 ## Questions/ideas from data cleaning:
 * Number of LACA flowers and buds present noted during weighing (not intentionally measured, CTW noted more from curiosity re: phenology).. if we use flowers for anything, should # flowers and # buds be summed?
 * Since flower info is available for LACA phytometers and background, could compare biomass projected fecundity (via allometric relationship) to count flowers/buds projected fecundity (via avg seed count per head? consider range of seeds per LACA head in specimen dataset)
+
+## Notes on data cleaning in practice:
+* CTW ended up cleaning background stems and ANPP in one script, and phytometer stems and ANPP in another. Not all ANPP in one and all stem counts in another.
+* Written out combined dataset does not include type of disturbance to background or phytometer (e.g. munched, rain disturbance trampling).. when analyzing dataset, may be good to consider specific type of disturbance, especially if plant was browsed.
+* Future needs: compare background stem density using 900cm^2 to projected density using area covered (only taken for grasses). CTW ran out of time to do this, but using area covered may help with low survivorship values (or one AVFA value that exceeds 100%?).   
